@@ -1,14 +1,14 @@
-Items are broken down into the following types:
+# Items are broken down into the following types:
 
-_Abilities_
-_Armor_
-_Artifacts_
-_Cyphers_
-_Equipment _
-_NPC attacks_ (pending)
-_Oddities_
-_Skills_
-_Weapons_
+* _Abilities_
+* _Armor_
+* _Artifacts_
+* _Cyphers_
+* _Equipment_ 
+* _NPC attacks_ (pending)
+* _Oddities_
+* _Skills_
+* _Weapons_
 
 **Abilities** have the following editable attributes: name, Enabler/Action, pool cost, category type, category value, tier, range, icon, description.  Abilities may be dropped onto the character sheet to be added to a character. Abilities may be re-ordered in the abilities tab, and rolled on directly from the tab using the black die icon on the right side of the description.
 

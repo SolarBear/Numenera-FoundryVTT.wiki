@@ -1,7 +1,7 @@
 Player character sheets follow the Cypher system convention of "[Player Name] is a [_**Descriptor**_][_**Type**_] who [_**Focus**_].
 
 # Pools
-## Might, speed, and intellect pools are listed and follow the convention of [_current total_] **/** [_pool max_].  Stat pool edge can also be found in this area.
+## Might, speed, and intellect ## pools are listed and follow the convention of [_current total_] **/** [_pool max_].  Stat pool edge can also be found in this area.
 
 ## Tier, Effort, and Damage Track progress can be found directly under the Might pool.
 

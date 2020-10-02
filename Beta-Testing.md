@@ -63,5 +63,4 @@ I'm aware of the following missing features:
 
 4. Reinstall the Numenera system from the list of available systems, not from the Manifest URL.
 
-You should be good!
-
+You should be good! Now the only step left is to send me your comments, requests and bug reports.

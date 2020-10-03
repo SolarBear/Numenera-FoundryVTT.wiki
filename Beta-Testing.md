@@ -47,11 +47,12 @@ Every single roll function related to PCs (eg. roll button for attributes, skill
 
 ##  Missing/incomplete stuff
 
-I'm aware of the following missing features:
+I'm aware of the following missing features and bugs:
 
 * No handling for automatic successes or failures (eg. task level <= 0 or >= 7)
 * Damage bonus from Effort
 * Effort on initiative rolls (that one's going to have to wait an upcoming release, it's not going to be trivial... :( )
+* Bug: on Mac OS, the dialog will not open since a PC's Ctrl key and a Mac's CMD key are different beasts
 
 # Okay, I'm done testing! What now?
 

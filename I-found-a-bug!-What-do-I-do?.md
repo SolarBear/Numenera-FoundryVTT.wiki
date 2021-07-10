@@ -1,6 +1,6 @@
 # 1. Report the bug
 
-Easy! Just create an issue here or report directly to me through Discord.
+Easy! Just create an issue [here](https://github.com/SolarBear/Numenera-FoundryVTT/issues) or report directly to me through Discord.
 
 # 2. Define the bug clearly
 

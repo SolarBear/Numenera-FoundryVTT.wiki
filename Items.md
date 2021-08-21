@@ -1,4 +1,6 @@
-# Items are broken down into the following types. Some types are optional, see the section below for more details.
+# Items
+
+Items are broken down into the following types. Some types are optional, see the section below for more details.
 
 * _Abilities_
 * _Armor_
